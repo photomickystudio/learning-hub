@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Streaming · SCM STUDIO</title>
+<link rel="icon" type="image/png" href="img/kmutt-logo.png"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="site.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><img src="img/kmutt-logo.png" alt="มจธ. KMUTT" width="326" height="380">SCM STUDIO</a><nav class="links"><a href="index.html">หน้าแรก</a><a href="hub.html" aria-current=page>Learning Hub</a><a href="updates.html">อัปเดต</a><a href="index.html#studio">ห้องสตูดิโอ</a></nav>
+<div class="right"><button class="btn" type="button" onclick="toggleTheme()" aria-label="สลับธีมมืด/สว่าง">☀</button><a class="btn solid" href="lesson.html">เริ่มเรียน</a></div></div></header>
+<main>
+
+<div class="wrap doc"><aside id="menu"><h2>คอร์ส</h2><a href="lesson.html">Basics Photographer</a><a href="videographer.html">Basics Videographer</a><a href="live.html" class=cur>Live Streaming</a><a href="obs.html">OBS Studio</a><a href="vmix.html">vMix</a><a href="diagram.html">Diagram LIVE</a><a href="audio-cable.html">Audio Cable</a><h2>หัวข้อ</h2><input type="search" id="q" placeholder="ค้นหัวข้อ" aria-label="ค้นหัวข้อ"><a class="sec" href="#video">วิดีโออธิบายระบบไลฟ์</a><a class="sec" href="#next">เรียนต่อ</a><a class="sec" href="#task">โจทย์ท้ายบท</a></aside><article><p class="muted"><a href="index.html">หน้าแรก</a> › บทเรียน › Live Streaming</p><h1>ไลฟ์สดจากสตูดิโอ</h1><p>OBS Studio · vMix · ไลฟ์สดจากสตูดิโอ</p><section id="video"><h2>วิดีโออธิบายระบบไลฟ์</h2><figure class="clip"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/WWF7UhM1iCo" title="LIVE Streaming" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><figcaption>LIVE Streaming · <a href="https://youtu.be/WWF7UhM1iCo" target="_blank" rel="noopener">เปิดบน YouTube ↗</a></figcaption></figure></section><section id="next"><h2>เรียนต่อ</h2><ul><li><a class="more" href="obs.html">OBS Studio →</a></li><li><a class="more" href="vmix.html">vMix Live Production & Streaming →</a></li><li><a class="more" href="diagram.html">Diagram LIVE →</a></li></ul></section><section id="task"><h2>โจทย์ท้ายบท</h2><p class="subhead">วางแผนรายการสด 5 นาที</p><p>ทำงานเป็นกลุ่ม 3–4 คน ออกแบบรายการสั้นก่อนเข้าห้องสตูดิโอ ยังไม่ต้องออกอากาศ</p><ol><li>ดูวิดีโออธิบายระบบไลฟ์ให้จบ</li><li>เขียนลำดับรายการพร้อมเวลา</li><li>ระบุกล้อง ไมโครโฟน และกราฟิกที่ต้องใช้</li><li>แบ่งหน้าที่ของแต่ละคน</li></ol><div class="note"><b>สิ่งที่ส่ง:</b> ผังรายการ 1 หน้า พร้อมรายการอุปกรณ์และหน้าที่</div><h3>เกณฑ์ตรวจ</h3><ul><li>ลำดับและเวลารวมไม่เกิน 5 นาที</li><li>ทุกช่วงระบุภาพและเสียงที่ใช้</li><li>มีแผนสำรองเมื่อกล้อง ไมโครโฟน หรืออินเทอร์เน็ตมีปัญหา</li></ul><p>ผลงานที่เห็นบุคคลต้องได้รับอนุญาตจากคนในภาพก่อนถ่ายและก่อนเผยแพร่</p></section></article><aside class="toc"><b>ในหน้านี้</b><a class="sec" href="#video">วิดีโออธิบายระบบไลฟ์</a><a class="sec" href="#next">เรียนต่อ</a><a class="sec" href="#task">โจทย์ท้ายบท</a></aside></div>
+</main>
+<footer><div class="wrap">SCM STUDIO · Learn by Making — เรียนรู้ด้วยการลงมือทำ<br>ดูแลโดยกลุ่มงานการสื่อสารเชิงกลยุทธ์และการตลาด (SCM) มจธ.</div></footer>
+<script>
+const q=document.getElementById('q');q.oninput=()=>document.querySelectorAll('#menu a.sec').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(q.value.trim().toLowerCase()));
+const L=[...document.querySelectorAll('.doc aside a[href^="#"]')],S=[...document.querySelectorAll('article section')];
+function spy(){let c=S[0]&&S[0].id;S.forEach(s=>{if(s.getBoundingClientRect().top<160)c=s.id});L.forEach(a=>a.classList.toggle('on',a.hash==='#'+c))}
+addEventListener('scroll',spy,{passive:true});spy();
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
+</script>
+<script src="mobile.js"></script>
+</body></html>

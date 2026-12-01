@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagram LIVE · SCM STUDIO</title>
+<link rel="icon" type="image/png" href="img/kmutt-logo.png"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="site.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><img src="img/kmutt-logo.png" alt="มจธ. KMUTT" width="326" height="380">SCM STUDIO</a><nav class="links"><a href="index.html">หน้าแรก</a><a href="hub.html" aria-current=page>Learning Hub</a><a href="updates.html">อัปเดต</a><a href="index.html#studio">ห้องสตูดิโอ</a></nav>
+<div class="right"><button class="btn" type="button" onclick="toggleTheme()" aria-label="สลับธีมมืด/สว่าง">☀</button><a class="btn solid" href="lesson.html">เริ่มเรียน</a></div></div></header>
+<main>
+
+<div class="wrap doc"><aside id="menu"><h2>คอร์ส</h2><a href="lesson.html">Basics Photographer</a><a href="videographer.html">Basics Videographer</a><a href="live.html">Live Streaming</a><a href="obs.html">OBS Studio</a><a href="vmix.html">vMix</a><a href="diagram.html" class=cur>Diagram LIVE</a><a href="audio-cable.html">Audio Cable</a><h2>หัวข้อ</h2><input type="search" id="q" placeholder="ค้นหัวข้อ" aria-label="ค้นหัวข้อ"><a class="sec" href="#live">ผังการเชื่อมต่อระบบ LIVE Streaming</a><a class="sec" href="#zoom">ผังระบบ Zoom Meeting + Facebook Live</a><a class="sec" href="#task">โจทย์ท้ายบท</a></aside><article><p class="muted"><a href="index.html">หน้าแรก</a> › บทเรียน › Diagram LIVE</p><h1>Diagram LIVE</h1><p>ผังการเชื่อมต่อระบบ · กล้อง · ไมโครโฟน · สวิตเชอร์ · คอมพิวเตอร์</p><section id="live"><h2>ผังการเชื่อมต่อระบบ LIVE Streaming</h2><a class="fig" href="img/diagram/live.jpg" target="_blank" rel="noopener"><img src="img/diagram/live.jpg" alt="ผังการเชื่อมต่อระบบ LIVE Streaming" loading="lazy"></a><p class="muted">กดที่ภาพเพื่อเปิดขนาดเต็ม</p></section><section id="zoom"><h2>ผังระบบ Zoom Meeting + Facebook Live</h2><a class="fig" href="img/diagram/zoom.jpg" target="_blank" rel="noopener"><img src="img/diagram/zoom.jpg" alt="ผังระบบ Zoom Meeting + Facebook Live" loading="lazy"></a><p class="muted">กดที่ภาพเพื่อเปิดขนาดเต็ม</p></section><section id="task"><h2>โจทย์ท้ายบท</h2><p class="subhead">วาดผังระบบของกลุ่มตัวเอง</p><p>ใช้ผังรายการจากบท Live Streaming มาออกแบบการเชื่อมต่ออุปกรณ์</p><ol><li>วาดเส้นภาพ เส้นเสียง และเครือข่ายแยกสีกัน</li><li>ระบุชนิดสายและช่อง IN / OUT ทุกเส้น</li><li>เขียนลำดับการเปิดเครื่อง</li></ol><div class="note"><b>สิ่งที่ส่ง:</b> ผังระบบ 1 หน้า และอธิบายเส้นทางของภาพกับเสียง 3–5 ประโยค</div><h3>เกณฑ์ตรวจ</h3><ul><li>ไล่สัญญาณจากต้นทางถึงปลายทางได้ครบ</li><li>ชนิดสายตรงกับช่องของอุปกรณ์</li><li>ลำดับเปิดเครื่องมีเหตุผล</li></ul><p>ผลงานที่เห็นบุคคลต้องได้รับอนุญาตจากคนในภาพก่อนถ่ายและก่อนเผยแพร่</p></section></article><aside class="toc"><b>ในหน้านี้</b><a class="sec" href="#live">ผังการเชื่อมต่อระบบ LIVE Streaming</a><a class="sec" href="#zoom">ผังระบบ Zoom Meeting + Facebook Live</a><a class="sec" href="#task">โจทย์ท้ายบท</a></aside></div>
+</main>
+<footer><div class="wrap">SCM STUDIO · Learn by Making — เรียนรู้ด้วยการลงมือทำ<br>ดูแลโดยกลุ่มงานการสื่อสารเชิงกลยุทธ์และการตลาด (SCM) มจธ.</div></footer>
+<script>
+const q=document.getElementById('q');q.oninput=()=>document.querySelectorAll('#menu a.sec').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(q.value.trim().toLowerCase()));
+const L=[...document.querySelectorAll('.doc aside a[href^="#"]')],S=[...document.querySelectorAll('article section')];
+function spy(){let c=S[0]&&S[0].id;S.forEach(s=>{if(s.getBoundingClientRect().top<160)c=s.id});L.forEach(a=>a.classList.toggle('on',a.hash==='#'+c))}
+addEventListener('scroll',spy,{passive:true});spy();
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
+</script>
+<script src="mobile.js"></script>
+</body></html>

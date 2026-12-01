@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>อัปเดตสื่อการสอน · SCM STUDIO</title>
+<link rel="icon" type="image/png" href="img/kmutt-logo.png"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="site.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><img src="img/kmutt-logo.png" alt="มจธ. KMUTT" width="326" height="380">SCM STUDIO</a><nav class="links"><a href="index.html">หน้าแรก</a><a href="hub.html">Learning Hub</a><a href="updates.html" aria-current=page>อัปเดต</a><a href="index.html#studio">ห้องสตูดิโอ</a></nav>
+<div class="right"><button class="btn" type="button" onclick="toggleTheme()" aria-label="สลับธีมมืด/สว่าง">☀</button><a class="btn solid" href="lesson.html">เริ่มเรียน</a></div></div></header>
+<main>
+<div class="wrap page"><a class="muted" href="index.html">← หน้าแรก</a><h1>อัปเดตสื่อการสอน</h1><p class="lead">สไลด์และคู่มือล่าสุดของ SCM STUDIO</p>
+<div class="filterbar"><div class="seg" role="group" aria-label="หมวด"><button type="button" data-f="all" aria-pressed="true">ทั้งหมด</button><button type="button" data-f="photo" aria-pressed="false">Photo</button><button type="button" data-f="live" aria-pressed="false">Live</button><button type="button" data-f="audio" aria-pressed="false">Audio</button></div><input type="search" id="q" placeholder="ค้นหา" aria-label="ค้นหาอัปเดต"></div><article class="entry" data-k="audio"><p class="mono muted">1 ธ.ค. 2569</p><div><h2><a href="audio-cable.html">Audio Cable</a></h2><span class="tag">AUDIO</span><p class="muted" style="margin-block:10px">บทความและวิดีโอเรื่องสายสัญญาณเสียง</p><ul><li>สายแอนะล็อกและสายลำโพง</li><li>สายดิจิทัล</li></ul></div></article><article class="entry" data-k="live"><p class="mono muted">25 พ.ย. 2569</p><div><h2>OBS Studio เบื้องต้น</h2><span class="tag">LIVE</span><p class="muted" style="margin-block:10px">แผนการสอนและคู่มือสำหรับนักศึกษาปี 1</p><ul><li>Scene และ Source</li><li>Audio Mixer</li><li>Mini Project</li></ul></div></article><article class="entry" data-k="photo"><p class="mono muted">25 พ.ย. 2569</p><div><h2>การเลือกใช้ระยะของเลนส์</h2><span class="tag">PHOTO</span><p class="muted" style="margin-block:10px">สไลด์บทเรียนภาพบุคคล กลุ่ม เด็ก มาโคร และวิว</p><ul><li>50 / 70–200 / 135 มม.</li><li>ระยะภาพและมุมกล้อง</li></ul></div></article><article class="entry" data-k="live"><p class="mono muted">22 ต.ค. 2569</p><div><h2>vMix เบื้องต้น</h2><span class="tag">LIVE</span><p class="muted" style="margin-block:10px">คู่มือสำหรับนักศึกษาปี 1</p><ul><li>เพิ่มภาพและจัดการสื่อ</li><li>สลับภาพ เสียง และถ่ายทอดสด</li></ul></div></article><article class="entry" data-k="photo"><p class="mono muted">6 ต.ค. 2569</p><div><h2>Photo Basics ปี 1</h2><span class="tag">PHOTO</span><p class="muted" style="margin-block:10px">ชุดสไลด์พื้นฐานการถ่ายภาพ</p><ul><li>การเปิดรับแสง</li><li>องค์ประกอบและการเล่าเรื่อง</li></ul></div></article><p id="none" class="muted" hidden>ไม่พบรายการ ลองคำค้นอื่น</p></div>
+</main>
+<footer><div class="wrap">SCM STUDIO · Learn by Making — เรียนรู้ด้วยการลงมือทำ<br>ดูแลโดยกลุ่มงานการสื่อสารเชิงกลยุทธ์และการตลาด (SCM) มจธ.</div></footer>
+<script>
+let f='all';const q=document.getElementById('q'),B=[...document.querySelectorAll('[data-f]')];
+function run(){let n=0;document.querySelectorAll('.entry').forEach(e=>{const ok=(f==='all'||e.dataset.k===f)&&e.textContent.toLowerCase().includes(q.value.trim().toLowerCase());e.hidden=!ok;n+=ok});document.getElementById('none').hidden=n>0}
+B.forEach(b=>b.onclick=()=>{f=b.dataset.f;B.forEach(x=>x.setAttribute('aria-pressed',x===b));run()});q.oninput=run;</script>
+</body></html>

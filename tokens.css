@@ -1,0 +1,33 @@
+/* SCM STUDIO — ครีม ส้ม แดง กรมท่า (ธีมสว่างเป็นค่าเริ่มต้น)
+   DB Heavent เรียกจากเครื่องผู้ใช้เท่านั้น */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+@font-face { font-family: "LH Heavent"; font-weight: 300; size-adjust: 135%; font-display: swap;
+  src: local("DB Heavent Light"), local("DBHeaventt-Light"); }
+@font-face { font-family: "LH Heavent"; font-weight: 400; size-adjust: 135%; font-display: swap;
+  src: local("DB Heavent"), local("DBHeavent"); }
+@font-face { font-family: "LH Heavent"; font-weight: 500; size-adjust: 135%; font-display: swap;
+  src: local("DB Heavent Med"), local("DBHeavent-Med"); }
+@font-face { font-family: "LH Heavent"; font-weight: 600 700; size-adjust: 135%; font-display: swap;
+  src: local("DB Heavent Bold"), local("DBHeavent-Bold"); }
+@font-face { font-family: "LH Heavent"; font-weight: 800 900; size-adjust: 135%; font-display: swap;
+  src: local("DB Heavent Black"), local("DBHeavent-Black"); }
+:root{
+  /* สีหลัก */
+  --cream:#F5E6CA; --orange:#FB9300; --red:#F54748; --navy:#343F56;
+
+  --bg:var(--cream); --panel:#FDF7EA; --raised:#EBD8B4; --line:#DCC79F;
+  --text:var(--navy); --muted:#4A5469; --faint:#545C6C;
+  --accent:#874600; --accent-2:#A92A2B; --accent-soft:#FCE3B8;
+  --ok:#1D6B41; --warn:var(--red); --pink:#A92A2B;
+  --btn:var(--orange); --on-btn:#1F2638;
+  --font:"LH Heavent","IBM Plex Sans Thai",system-ui,sans-serif;
+  --mono:"IBM Plex Mono","LH Heavent",ui-monospace,monospace;
+  --r-sm:8px; --r-md:12px; --r-lg:18px; --max:1132px;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#262E40; --panel:var(--navy); --raised:#414D68; --line:#4E5975;
+  --text:var(--cream); --muted:#DCCFB5; --faint:#C3BCAC;
+  --accent:#FFAD33; --accent-2:#FF9C9C; --accent-soft:#4A4136;
+  --ok:#7FDCA6; --warn:#FF7F80; --pink:#FF9C9C; color-scheme:dark;
+}
